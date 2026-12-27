@@ -206,4 +206,3 @@ python star.py
 Made with 💙 by [Sanyam Tyagi](https://github.com/sanyamtyagi229)
 
 </div>
->>>>>>> b4c48ba (Add prediction function, README usage, and HR diagram)
